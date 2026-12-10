@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shopping Mall Website - Sample Design Concept</title>
+<meta name="description" content="Sample design concept for a shopping mall website, made by Abhishek. Not an official website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#10264a;--blue:#1d4ed8;--teal:#0ea5a4;--gold:#f5b301;--light:#f1f6ff;--ink:#16213a;--muted:#5b6b86;--white:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Poppins',sans-serif;color:var(--ink);background:#fbfdff;line-height:1.6}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  .sample-bar{background:var(--gold);color:#3a2a00;text-align:center;font-size:.8rem;font-weight:600;padding:8px 14px}
+
+  header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #dde7f7;z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .logo{font-weight:700;font-size:1.1rem;color:var(--navy)}
+  .logo span{color:var(--teal)}
+  nav a{margin-left:18px;font-size:.88rem;font-weight:500;color:var(--muted)}
+  nav a:hover{color:var(--blue)}
+
+  .hero{background:linear-gradient(135deg,var(--navy),#1e3a8a 60%,#0f766e);color:var(--white);text-align:center;padding:80px 0 70px}
+  .pill{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:6px 16px;border-radius:30px;font-size:.8rem;margin-bottom:18px}
+  .hero h1{font-size:clamp(2rem,6vw,3.3rem);line-height:1.15;margin-bottom:14px}
+  .hero p{max-width:580px;margin:0 auto 26px;opacity:.92}
+  .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:13px 26px;border-radius:40px;font-weight:600;font-size:.92rem;transition:.2s}
+  .btn-gold{background:var(--gold);color:#2b2000}
+  .btn-gold:hover{transform:translateY(-2px)}
+  .btn-line{border:2px solid rgba(255,255,255,.7);color:var(--white)}
+  .btn-line:hover{background:rgba(255,255,255,.15)}
+  .btn-blue{background:var(--blue);color:var(--white)}
+
+  .stats{background:var(--white);margin-top:-34px;position:relative;border-radius:18px;box-shadow:0 10px 30px rgba(16,38,74,.12);display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));text-align:center;padding:22px 10px;gap:10px}
+  .stats b{display:block;font-size:1.5rem;color:var(--blue)}
+  .stats span{font-size:.82rem;color:var(--muted)}
+
+  section{padding:64px 0}
+  .title{text-align:center;margin-bottom:36px}
+  .title h2{font-size:clamp(1.5rem,4vw,2.1rem);color:var(--navy)}
+  .title p{color:var(--muted);margin-top:6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+  .card{background:var(--white);border:1px solid #e0eaf8;border-radius:16px;padding:26px 18px;text-align:center;transition:.25s}
+  .card:hover{transform:translateY(-5px);box-shadow:0 12px 26px rgba(29,78,216,.12)}
+  .card .icon{font-size:2.2rem;margin-bottom:8px}
+  .card h3{font-size:1.02rem;color:var(--navy);margin-bottom:4px}
+  .card p{font-size:.85rem;color:var(--muted)}
+  .alt{background:var(--light)}
+
+  .floors{display:grid;gap:12px;max-width:700px;margin:0 auto}
+  .floor{display:flex;align-items:center;gap:16px;background:var(--white);border:1px solid #e0eaf8;border-radius:14px;padding:16px 18px}
+  .floor .no{background:var(--blue);color:var(--white);width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0}
+  .floor h3{font-size:1rem;color:var(--navy)}
+  .floor p{font-size:.84rem;color:var(--muted)}
+
+  .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+  .info{background:var(--white);border:1px solid #e0eaf8;border-radius:16px;padding:26px}
+  .info h3{color:var(--navy);margin-bottom:12px}
+  .info p{font-size:.92rem;color:var(--muted);margin-bottom:9px}
+  .info strong{color:var(--ink)}
+  .ph{background:#fff7d6;border-radius:6px;padding:1px 6px;color:#6b5200;font-weight:600}
+
+  .offer{background:linear-gradient(135deg,var(--teal),var(--blue));color:var(--white);text-align:center;padding:52px 20px}
+  .offer h2{font-size:clamp(1.4rem,4vw,2rem);margin-bottom:8px}
+  .offer p{opacity:.95;margin-bottom:20px}
+
+  footer{background:var(--navy);color:#b9c6e0;text-align:center;padding:24px 20px;font-size:.82rem}
+</style>
+</head>
+<body>
+
+<!--
+  HOW TO CUSTOMISE (delete this note before publishing)
+  This is a SAMPLE CONCEPT. Search for [Mall Name], [Area] and the yellow placeholder text,
+  and replace them with real details only after the mall owner agrees and gives you the details.
+-->
+
+<div class="sample-bar">Sample design concept made by Abhishek to show what a mall website could look like. This is not an official website.</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo">[Mall <span>Name]</span></a>
+    <nav>
+      <a href="#shops">Shops</a>
+      <a href="#floors">Floors</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" style="padding-bottom:90px">
+    <div class="wrap">
+      <span class="pill">🛍️ Shop · Eat · Enjoy</span>
+      <h1>Everything You Love,<br>Under One Roof</h1>
+      <p>Fashion, food, entertainment and family fun, all in one place in [Area], Hyderabad.</p>
+      <div class="btns">
+        <a class="btn btn-gold" href="#shops">Explore Shops</a>
+        <a class="btn btn-line" href="#visit">Plan Your Visit</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div><b>100+</b><span>Stores &amp; brands</span></div>
+      <div><b>Food Court</b><span>Many cuisines</span></div>
+      <div><b>Cinema</b><span>Latest movies</span></div>
+      <div><b>Parking</b><span>Easy &amp; spacious</span></div>
+    </div>
+  </div>
+
+  <section id="shops">
+    <div class="wrap">
+      <div class="title">
+        <h2>Shop by Category</h2>
+        <p>Find your favourite stores quickly</p>
+      </div>
+      <div class="grid">
+        <div class="card"><div class="icon">👗</div><h3>Fashion</h3><p>Men, women and kids wear</p></div>
+        <div class="card"><div class="icon">📱</div><h3>Electronics</h3><p>Mobiles, gadgets and accessories</p></div>
+        <div class="card"><div class="icon">👟</div><h3>Footwear</h3><p>Shoes, sandals and sports</p></div>
+        <div class="card"><div class="icon">💄</div><h3>Beauty</h3><p>Cosmetics and personal care</p></div>
+        <div class="card"><div class="icon">🎁</div><h3>Gifts &amp; Home</h3><p>Decor, gifts and essentials</p></div>
+        <div class="card"><div class="icon">🧸</div><h3>Kids Zone</h3><p>Toys, games and play area</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="floors">
+    <div class="wrap">
+      <div class="title">
+        <h2>Floor Guide</h2>
+        <p>Know where to go before you arrive (sample layout)</p>
+      </div>
+      <div class="floors">
+        <div class="floor"><div class="no">G</div><div><h3>Ground Floor</h3><p>Fashion, footwear and beauty</p></div></div>
+        <div class="floor"><div class="no">1</div><div><h3>First Floor</h3><p>Electronics, home and gifts</p></div></div>
+        <div class="floor"><div class="no">2</div><div><h3>Second Floor</h3><p>Kids zone and games</p></div></div>
+        <div class="floor"><div class="no">3</div><div><h3>Top Floor</h3><p>Food court and cinema</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="title">
+        <h2>Why Visit Us</h2>
+      </div>
+      <div class="grid">
+        <div class="card"><div class="icon">🍔</div><h3>Food Court</h3><p>Snacks, meals and desserts for everyone</p></div>
+        <div class="card"><div class="icon">🎬</div><h3>Movies</h3><p>Watch the latest releases</p></div>
+        <div class="card"><div class="icon">👨‍👩‍👧</div><h3>Family Friendly</h3><p>Safe, clean and comfortable</p></div>
+        <div class="card"><div class="icon">🎉</div><h3>Festival Offers</h3><p>Seasonal sales and events</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="offer">
+    <h2>Shop Owners: Get Your Store Listed</h2>
+    <p>A mall website helps customers find your shop, offers and timings online.</p>
+    <a class="btn btn-gold" href="#visit">Contact the Mall Office</a>
+  </div>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="title">
+        <h2>Plan Your Visit</h2>
+      </div>
+      <div class="info-grid">
+        <div class="info">
+          <h3>📍 Location &amp; Timings</h3>
+          <p><strong>Address:</strong><br><span class="ph">[Full mall address, Hyderabad]</span></p>
+          <p><strong>Open:</strong><br><span class="ph">[Daily, 10:00 AM – 10:00 PM]</span></p>
+          <p><strong>Parking:</strong><br><span class="ph">[Parking details]</span></p>
+        </div>
+        <div class="info">
+          <h3>📞 Contact</h3>
+          <p><strong>Phone:</strong><br><span class="ph">[Mall phone number]</span></p>
+          <p><strong>Email:</strong><br><span class="ph">[Mall email]</span></p>
+          <p style="margin-top:16px"><a class="btn btn-blue" href="https://www.google.com/maps" target="_blank" rel="noopener">🗺️ Open Google Maps</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Sample design concept by Abhishek. Not an official website. All names and details are placeholders.
+</footer>
+
+</body>
+</html>
